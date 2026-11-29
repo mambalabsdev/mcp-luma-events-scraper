@@ -1,0 +1,52 @@
+{
+  "name": "@mambalabsdev/mcp-luma-events-scraper",
+  "version": "1.0.0",
+  "description": "MCP server for Luma Events Scraper. Upcoming public lu.ma events by city, category, or organizer calendar. Runs on Apify. Clay-ready output.",
+  "type": "module",
+  "bin": {
+    "mcp-luma-events-scraper": "./build/index.js"
+  },
+  "files": [
+    "build",
+    "README.md",
+    "LICENSE",
+    "SECURITY.md"
+  ],
+  "scripts": {
+    "build": "tsc && chmod +x build/index.js",
+    "test": "npm run build && node --test test/*.test.js",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "luma",
+    "lu.ma",
+    "events",
+    "event scraper",
+    "tech events",
+    "ai events",
+    "event leads",
+    "apify",
+    "clay"
+  ],
+  "author": "Mamba Labs <labs@mambamindsetgrowth.com>",
+  "license": "MIT",
+  "homepage": "https://apify.com/mambalabs/luma-events-scraper",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mambalabsdev/mcp-luma-events-scraper"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "@types/node": "^26.2.0",
+    "typescript": "5.9.3"
+  },
+  "mcpName": "com.mambabuilt/mcp-luma-events-scraper"
+}

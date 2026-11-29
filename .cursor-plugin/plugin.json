@@ -1,0 +1,35 @@
+{
+  "name": "mcp-luma-events-scraper",
+  "displayName": "Luma Events Scraper",
+  "version": "1.0.0",
+  "description": "MCP server for Luma Events Scraper. Upcoming public lu.ma events by city, category, or organizer calendar. Runs on Apify. Clay-ready output.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com"
+  },
+  "homepage": "https://mambabuilt.com",
+  "repository": "https://github.com/mambalabsdev/mcp-luma-events-scraper",
+  "license": "MIT",
+  "category": "productivity",
+  "tags": [
+    "luma",
+    "lu.ma",
+    "events",
+    "event scraper",
+    "tech events",
+    "ai events",
+    "event leads"
+  ],
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "luma",
+    "lu.ma",
+    "events",
+    "event scraper",
+    "tech events",
+    "ai events",
+    "event leads"
+  ],
+  "mcpServers": ".mcp.json"
+}
