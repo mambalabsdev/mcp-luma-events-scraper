@@ -1,6 +1,6 @@
 {
   "name": "@mambalabsdev/mcp-luma-events-scraper",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "MCP server for Luma Events Scraper. Upcoming public lu.ma events by city, category, or organizer calendar. Runs on Apify. Clay-ready output.",
   "type": "module",
   "bin": {
