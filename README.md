@@ -4,6 +4,8 @@
 
 An MCP server for the Mamba Labs Luma Events Scraper actor on Apify. Upcoming public Luma events by city, category, or organizer calendar.
 
+![Luma Events Scraper output sample](docs/screenshots/luma-events-scraper.png)
+
 ## What's Inside
 
 - [What it does](#what-it-does)
