@@ -18,7 +18,7 @@ An MCP server for the Mamba Labs Luma Events Scraper actor on Apify. Upcoming pu
 
 ## What it does
 
-Give Luma cities, categories, organizer calendars, or event links. The actor reads Luma's public event feeds, the same ones luma.com shows a logged out visitor, and returns one row per upcoming event: date, venue, ticket price, guest count, host names, and the organizer's links. Events already returned by an earlier source are skipped free. Attendee lists are never read.
+Give Luma cities, categories, organizer calendars, or event links. The actor reads Luma's public event feeds, the same ones luma.com shows a logged out visitor, and returns one row per upcoming event: date, venue, ticket price, guest count, host names, the organizer's links, and each host's website domain, LinkedIn company page, and X handle. Events already returned by an earlier source are skipped free. Attendee lists are never read.
 
 All of the work runs on Apify. This package is a thin client that starts the actor run, waits for it, and hands back the dataset rows.
 

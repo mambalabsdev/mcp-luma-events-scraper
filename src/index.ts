@@ -211,7 +211,7 @@ server.registerTool(
   {
     title: "Find upcoming Luma events by city, category, or organizer calendar",
     description:
-      "Give Luma cities (sf, nyc, london), optional categories (ai, tech, crypto), organizer calendar links, or event links. Returns one row per upcoming public Luma event: name, start and end time, venue and address when public, ticket price, sold out, guest count, host names, and the organizer's calendar, website, X, and LinkedIn. No attendee lists. Pay per event on Apify: 0.004 USD per event row.",
+      "Give Luma cities (sf, nyc, london), optional categories (ai, tech, crypto), organizer calendar links, or event links. Returns one row per upcoming public Luma event: name, start and end time, venue and address when public, ticket price, sold out, guest count, host names, the organizer's calendar, website, X, and LinkedIn, and each host's website, domain, LinkedIn page, LinkedIn company page, and X handle (host_domains, host_company_linkedin_urls). No attendee lists. Pay per event on Apify: 0.004 USD per event row.",
     annotations: {
       title: "Find upcoming Luma events by city, category, or organizer calendar",
       readOnlyHint: true,
